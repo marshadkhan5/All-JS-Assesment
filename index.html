@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assessment - 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Solve all JS questions</h2>
+
+    <p>
+        Section 1: JavaScript Basics (1–5)<br>
+        1. JavaScript kya hoti hai? 2 lines mein explain karo.<br>
+        Ans. JavaScript is a high level programming language.<br>
+        It is interact between user and machine language.<br>
+<br>
+        2. JavaScript ka use kaha kaha hota hai? 3 examples do.<br>
+        Ans. JavaScript ka use web development, mobile app development, aur game development mein hota hai.<br>
+        <br>
+        3. Browser JavaScript ko kaise run karta hai?<br>
+        Ans. Browser JavaScript ko line by line run karta hai.<br>
+        <br>
+        4. JavaScript ek compiled language hai ya interpreted?<br>
+        Ans. Interpreted.<br>
+        <br>
+        5. Ek simple "Hello World" program likho.<br>
+        console.log("Hello World");<br>
+        <br>
+        🟢 Section 2: Interpreter vs Compiler (6–10)<br>
+        1. Interpreter kya hota hai?<br>
+        Ans. Interpreter code ko line by line run karta hai.<br>
+        <br>
+        2. Compiler kya hota hai?<br>
+        Ans. Compiler code ko pora aik saath run karta hay.<br>
+        <br>
+        3. JavaScript interpreter-based kyun kehlati hai?<br>
+        Ans. Yeh code ko line by line run kerti hay.<br>
+        <br>
+        4. Interpreter aur compiler mein 2 differences likho.<br>
+        Ans. Interpreter code ko line by line run karta hai, jabki compiler code ko pora aik saath run karta hai.<br>
+        <br>
+        5. Kaunsi language compiler use karti hai? (example do)<br>
+        Ans. C++ compiler use karti hai.<br
+        <br>
+        🟡 Section 3: Variables (var, let, const) (11–20)<br>
+        1. Variable kya hota hai?<br>
+        Ans. Variable ek container hota hai jisme hum data store kar sakte hain.<br>
+        <br>
+        2. var, let, aur const mein basic difference kya hai?<br>
+        Ans. var can re-declare and re-assign, let can re-assign but not re-declare, const cannot re-declare or re-assign.<br>
+        <br>
+        3. var ka scope kya hota hai?<br>
+        Ans. var ka scope function scope hota hai.<br>
+        <br>
+        4. let ka scope kya hota hai?<br>
+        Ans. let ka scope block scope hota hai.<br>
+        <br>
+        5. const ka use kab karte hain?<br>
+        Ans. const ka use tab karte hain jab variable ko change na karna ho.<br>
+        <br>
+        6. Kya const variable ko reassign kar sakte hain?<br>
+        Ans. Nahi.<br>
+        7. Output kya hoga?<br>
+        <br>
+        var x = 10;<br>
+        var x = 20;<br>
+        console.log(x);<br>
+        Ans. 20<br>
+        <br>
+        1. Output kya hoga?<br>
+        let y = 10;<br>
+        y = 15;<br>
+        console.log(y);<br>
+        Ans. 15<br>
+        <br>
+        1. Error identify karo:<br>
+        const z = 5;<br>
+        z = 10;<br>
+        Ans. const variable ko reassign nahi kar sakte.<br>
+        <br>
+        🟡 Section 4: Data Types (21–28)<br>
+        1. JavaScript mein kitne types ke data types hote hain?<br>
+        Ans. JavaScript mein 2 data types hote hain - Primitive aur Non-Primitive.<br>
+        <br>
+        2. Primitive data types ke naam likho.<br>
+        Ans. Primitive data types - string, number, boolean, null, undefined.<br>
+        <br>
+        3. string kya hoti hai? Example do.<br>
+        Ans. String ek sequence of characters hoti hai.<br>
+        Example: "Hello, World!"<br>
+        <br>
+        4. number data type kya hai?<br>
+        Ans. Number data type ek numeric value ko represent karta hai.<br>
+        Example: 10, 3.14<br>
+        <br>
+        5. boolean kya hota hai?<br>
+        Ans. Boolean data type true ya false values ko represent karta hai.<br>
+        <br>
+        6. null aur undefined mein difference kya hai?<br>
+        Ans. null ek defined value hai, jabkay undefined may koi value nahi di jati.<br>
+        <br>
+        7. Object kya hota hai?<br>
+        Ans. Object stores data in key-value pairs.<br>
+        <br>
+        8. Array kya hota hai? Example do.<br>
+        Ans. Array stores multiple values in an ordered list.<br>
+        Example: [1, 2, 3, 4, 5]<br>
+        <br>
+        🟡 Section 5: typeof (29–32)<br>
+        1. typeof operator kya karta hai?<br>
+        Ans. Data type batata hai.<br>
+        <br>
+        2. Output kya hoga?<br>
+        typeof "Hello"<br>
+        Ans. "string"<br>
+        <br>
+        1. Output kya hoga?<br>
+        typeof 123<br>
+        Ans. "number"<br>
+        <br>
+        1. Output kya hoga?<br>
+        typeof null<br>
+        Ans. "object"<br>
+        <br>
+        🟠 Section 6: Truthy & Falsy (33–37)<br>
+        1. Truthy value kya hoti hai?<br>
+        Ans. Truthy value wo hoti hai jo condition mein true evaluate hoti hai.<br>
+        <br>
+        2. Falsy values ke naam likho (kam se kam 5).<br>
+        Ans. "", 0, False, NaN, Null, undefined<br>
+        <br>
+        3. Output kya hoga?<br>
+        if (0) {<br>
+        console.log("Yes");<br>
+        } else {<br>
+        console.log("No");<br>
+        }<br>
+        Ans. Sawal samajh nahi aaya<br>
+        <br>
+        1. Output kya hoga?<br>
+        if ("Hello") {<br>
+        console.log("True");<br>
+        }<br>
+        Ans. True<br>
+        <br>   
+        1. false, 0, "" — kya yeh truthy hain ya falsy?<br>
+        Ans. Falsy<br>
+        <br>
+        🟠 Section 7: Operators (38–42)<br>
+        1. Arithmetic operators ke naam likho.<br>
+        Ans. +, -, *, /, %<br>
+        <br>
+        2. Output kya hoga?<br>
+        let a = 5 + 3 * 2;<br>
+        console.log(a);<br>
+        Ans. 11<br>
+        <br>
+        1. = aur == mein difference kya hai?<br>
+        Ans. = assignment operator hai, jabki == comparison operator hai.<br>
+        <br>
+        2. === ka use kyun hota hai?<br>
+        Ans. === strict equality operator hai, jo data type bhi check karta hai.<br>
+        <br>
+        3. Output kya hoga?<br>
+        5 == "5"<br>
+        Ans. true<br>
+        <br>
+        🔵 Section 8: Comparison Operators (43–45)<br>
+        1. Comparison operators ke naam likho.<br>
+        Ans. ==, ===, !=, !==, >, <, >=, <=<br>
+        <br>
+        2. Output kya hoga?<br>
+        10 > 5<br>
+        Ans. true<br>
+        <br>
+        1. Output kya hoga?<br>
+        10 === "10"<br>
+        Ans. false<br>
+        <br>
+        🔵 Section 9: Logical Operators (46–48)<br>
+        1. Logical operators ke naam likho.<br>
+        Ans. &&, ||, !<br>
+        <br>
+        2. Output kya hoga?<br>
+        true && false<br>
+        Ans. false<br>
+        <br>
+        1. Output kya hoga?<br>
+        true || false<br>
+        Ans. true<br>
+        <br>
+        🔴 Section 10: Increment / Decrement (49–50)<br>
+        1. Output kya hoga?<br>
+        let x = 5;<br>
+        x++;<br>
+        console.log(x);<br>
+        Ans. 6<br>
+        <br>
+        1. Output kya hoga?<br>
+        let y = 5;<br>
+        console.log(++y);<br>
+        Ans. 6<br>
+
+    </p>
+</body>
+<script src="app.js"></script>
+
+</html>
